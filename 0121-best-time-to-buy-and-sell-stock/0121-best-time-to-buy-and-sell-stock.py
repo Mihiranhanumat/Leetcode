@@ -1,11 +1,18 @@
 class Solution(object):
     def maxProfit(self, prices):
-        min_price = float('inf') #infinity set kar denge positive infinity 
-        max_profit = 0
+        maxPro= 0
+        left = 0    
+        right = 1
 
-        for price in prices:
-            min_price = min(min_price, price)
-            max_profit = max(max_profit, price - min_price)
-        return max_profit
+        while right<len(prices):
+            if prices[left]<prices[right]:
+                profit= prices[right]-prices[left]
+                maxPro= max(profit,maxPro)
+
+            else:
+                left=right
+            right+=1
+        
+        return maxPro
 
         

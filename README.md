@@ -17,6 +17,7 @@
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0011-container-with-most-water](https://github.com/Mihiranhanumat/Leetcode/tree/main/0011-container-with-most-water/) | Medium |
 | [0303-range-sum-query-immutable](https://github.com/Mihiranhanumat/Leetcode/tree/main/0303-range-sum-query-immutable/) | Easy |
 ## Design
 | Problem Name | Difficulty |
@@ -26,4 +27,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0303-range-sum-query-immutable](https://github.com/Mihiranhanumat/Leetcode/tree/main/0303-range-sum-query-immutable/) | Easy |
+## Two Pointers
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0011-container-with-most-water](https://github.com/Mihiranhanumat/Leetcode/tree/main/0011-container-with-most-water/) | Medium |
+## Greedy
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0011-container-with-most-water](https://github.com/Mihiranhanumat/Leetcode/tree/main/0011-container-with-most-water/) | Medium |
 <!---LeetCode Topics End-->

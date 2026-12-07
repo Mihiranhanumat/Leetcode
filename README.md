@@ -30,6 +30,7 @@
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Mihiranhanumat/Leetcode/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0217-contains-duplicate](https://github.com/Mihiranhanumat/Leetcode/tree/main/0217-contains-duplicate/) | Easy |
 | [0303-range-sum-query-immutable](https://github.com/Mihiranhanumat/Leetcode/tree/main/0303-range-sum-query-immutable/) | Easy |
+| [0503-next-greater-element-ii](https://github.com/Mihiranhanumat/Leetcode/tree/main/0503-next-greater-element-ii/) | Medium |
 ## Design
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -82,8 +83,13 @@
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/Mihiranhanumat/Leetcode/tree/main/0020-valid-parentheses/) | Easy |
 | [0155-min-stack](https://github.com/Mihiranhanumat/Leetcode/tree/main/0155-min-stack/) | Medium |
+| [0503-next-greater-element-ii](https://github.com/Mihiranhanumat/Leetcode/tree/main/0503-next-greater-element-ii/) | Medium |
 ## Bracket Sequences
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/Mihiranhanumat/Leetcode/tree/main/0020-valid-parentheses/) | Easy |
+## Monotonic Stack
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0503-next-greater-element-ii](https://github.com/Mihiranhanumat/Leetcode/tree/main/0503-next-greater-element-ii/) | Medium |
 <!---LeetCode Topics End-->

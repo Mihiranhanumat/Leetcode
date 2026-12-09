@@ -31,6 +31,7 @@
 | [0217-contains-duplicate](https://github.com/Mihiranhanumat/Leetcode/tree/main/0217-contains-duplicate/) | Easy |
 | [0303-range-sum-query-immutable](https://github.com/Mihiranhanumat/Leetcode/tree/main/0303-range-sum-query-immutable/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/Mihiranhanumat/Leetcode/tree/main/0503-next-greater-element-ii/) | Medium |
+| [0643-maximum-average-subarray-i](https://github.com/Mihiranhanumat/Leetcode/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0735-asteroid-collision](https://github.com/Mihiranhanumat/Leetcode/tree/main/0735-asteroid-collision/) | Medium |
 ## Design
 | Problem Name | Difficulty |
@@ -98,4 +99,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0735-asteroid-collision](https://github.com/Mihiranhanumat/Leetcode/tree/main/0735-asteroid-collision/) | Medium |
+## Sliding Window
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0643-maximum-average-subarray-i](https://github.com/Mihiranhanumat/Leetcode/tree/main/0643-maximum-average-subarray-i/) | Easy |
 <!---LeetCode Topics End-->
